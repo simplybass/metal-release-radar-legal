@@ -1,98 +1,130 @@
 <p align="center">
   <img src="logo.png" width="200" alt="Metal Release Radar Logo">
 </p>
+
 <h1 align="center">🤘 Metal Release Radar</h1>
-<p align="center"><strong>Never miss a new release from your favorite artists.</strong></p>
-<hr>
 
-**Current version: v2.7 — Interactive Server Settings (Beta)**
+<p align="center">
+  <strong>Never miss a new release from your favorite artists.</strong>
+</p>
 
-Metal Release Radar is an independently operated Discord application that tracks music releases and delivers notifications directly to your Discord server. Originally created with metal, metalcore, post-hardcore, and Christian metal fans in mind, it supports artists across all genres.
+---
 
-**Built for metalheads. Designed for every music lover.**
+**Current version:** v2.8.2  
+**Release status:** Closed Beta
+
+Metal Release Radar is a free Discord application that automatically tracks music releases and delivers notifications directly to your Discord server.
+
+Built for metalheads. Designed for every music lover.
 
 ## 🚀 Add to Discord
 
-[**Invite Metal Release Radar to your Discord server**](https://discord.com/oauth2/authorize?client_id=1578455675229569227)
+[Invite Metal Release Radar](https://discord.com/oauth2/authorize?client_id=1578455675229569227)
 
-Free to use. No dedicated computer or streaming subscription required to use the bot.
+No dedicated computer or streaming subscription required.
 
 ## 🎸 Features
 
-- Automatic album, EP, and single release notifications
-- Independent server watchlists and configurable notification channels
-- Artist autocomplete, improved word-prefix matching, and automatic selection of single exact matches
-- Persistent search queue, live onboarding updates, and automatic initial release synchronization
-- Bulk addition and confirmed bulk removal of up to ten artists per submission
-- Immediate removal for uniquely matched artists
-- Paginated artist lists and interactive discography browsing with release filters
-- Latest release lookup, artwork, track counts, and genre information
-- Interactive settings with pause, resume, refresh, and manual release checks
-- Cached artist profiles, releases, searches, and streaming links
-- Duplicate prevention, historical notification safeguards, and API quota protection
-- Encrypted temporary onboarding tokens and automatic session expiration
-- Daily cleanup of eligible artist caches after at least 30 days without tracking by any server, when enabled
-- Cloud-hosted architecture
+- Automatic album, EP, and single notifications
+- Independent server watchlists and settings
+- Automatic artist discovery and verification
+- Live artist onboarding
+- Bulk artist addition and removal
+- Interactive discography browsing
+- Album artwork and release information
+- Historical release backfill
+- Automatic duplicate notification protection
+- Interactive notification pause and resume controls
+- Smart streaming links
+- Automatic artist cache management
 
-## 🎧 Streaming Platforms
+## 🎧 Supported Streaming Platforms
 
 - 🎵 Apple Music
 - 🟢 Spotify
 - 🔴 YouTube Music
 - 💎 Tidal
 
-Apple Music is the primary release information source. Smart Links powered by [MusicLink](https://musiclink.one/) provide direct album links when matching results are available. Search links are used as fallbacks. All four platforms are offered without requiring a platform preference.
+Direct release links are provided when available, with search links as a fallback.
+
+Smart Links are powered by [MusicLink](https://musiclink.one/).
 
 ## ⚙️ Getting Started
 
-1. Invite Metal Release Radar to your Discord server.
+1. Invite Metal Release Radar to your server.
 2. Create a dedicated music release channel.
-3. Grant the bot View Channel, Send Messages, and Embed Links permissions in that channel.
-4. Run `/setup` in the notification channel.
-5. Use `/add` or `/bulkadd` to start tracking artists.
-6. Use `/pending` to review ambiguous artist matches if needed.
-7. Wait for automatic synchronization, then use `/latest` or `/discography` to browse releases.
+3. Ensure the bot has View Channel, Send Messages, and Embed Links permissions.
+4. Run `/setup` in your notification channel.
+5. Use `/add` or `/bulkadd` to track your favorite artists.
+6. Enjoy automatic release notifications!
 
-Daily release scans run automatically. `/check` requests an optional manual scan, subject to a shared 15-minute cooldown.
-
-## 💬 Discord Commands
+## 💬 Commands
 
 | Command | Description |
 |---|---|
-| `/status` | Check application status |
-| `/setup` | Configure the notification channel |
-| `/add` | Search for and track an artist |
-| `/bulkadd` | Add up to ten artists, one per line |
-| `/pending` | Review or dismiss pending searches |
-| `/remove` | Remove an artist; select a profile if ambiguous |
-| `/bulkremove` | Select up to ten artists across pages and confirm removal |
-| `/artists` | Browse the paginated watchlist |
-| `/latest` | View the latest synchronized release |
-| `/discography` | Browse cached releases by category |
-| `/settings` | View settings and manage notifications or request a scan |
+| `/setup` | Configure your notification channel |
+| `/add` | Track an artist |
+| `/remove` | Remove a tracked artist |
+| `/bulkadd` | Add up to 10 artists |
+| `/bulkremove` | Remove up to 10 artists |
+| `/artists` | Browse your watchlist |
+| `/pending` | Review pending artist searches |
+| `/latest` | View an artist's latest release |
+| `/discography` | Browse an artist's releases |
+| `/backfill` | Catch up on recent releases |
+| `/settings` | View and manage server settings |
 | `/check` | Request a manual release scan |
+| `/status` | Check application status |
 | `/help` | Display available commands |
 
-Management actions require Manage Server or Administrator permissions. Most commands are used in the configured notification channel.
+Management commands require Manage Server or Administrator permissions.
 
-## 🔍 Artist Discovery
+## 📅 Catch Up on Releases
 
-Select cached artists from autocomplete or search by name or Apple Music artist URL. New searches are processed in the background. Single exact matches can be selected automatically; ambiguous matches require review. Live onboarding messages update for up to 14 minutes, with `/pending` available as a fallback. Release synchronization may take additional time.
+Use `/backfill` to discover previously unannounced releases from your tracked artists.
 
-## 🔔 Notifications and Settings
+Available periods:
 
-Each server maintains its own watchlist and notification settings. Notifications include release information and streaming links. Persistent delivery tracking helps prevent duplicate announcements, but delivery is not guaranteed.
+- This month
+- Last month
+- Last 7 days
+- Last 30 days
 
-Pausing notifications does not stop release synchronization, artist management, or browsing. Resuming suppresses older releases, including releases dated on the resume date, to avoid a backlog. An already in-flight notification may still arrive after pausing. Manual scans use the existing shared cooldown.
+Filter by Albums, EPs, Singles, or All releases.
 
-## 🧹 Cache Retention
+Running `/backfill` without options defaults to all eligible releases from the current month.
 
-Removing an artist removes that server's watchlist entry and associated notification records. Shared artist caches are retained while any server tracks the artist. When automatic cleanup is enabled, eligible artist profiles, mappings, cached releases, and synchronization records can be removed after at least 30 days untracked. Re-adding an artist resets retention. Active searches, onboarding, or synchronization can delay cleanup. Shared streaming links are retained separately.
+Notifications require confirmation before delivery.
 
-## 📄 Privacy, Terms, and Support
+## 🛡️ Fair Usage
 
-- [Privacy Policy](https://github.com/simplybass/metal-release-radar-legal/blob/main/PRIVACY.md)
-- [Terms of Service](https://github.com/simplybass/metal-release-radar-legal/blob/main/TERMS.md)
-- [Official project and support repository](https://github.com/simplybass/metal-release-radar-legal)
+During closed beta, the following limits apply:
 
-Metal Release Radar is in beta. Release coverage, metadata accuracy, and service availability are not guaranteed. It is not affiliated with the supported streaming platforms or Discord.
+- 100 tracked artists per server
+- 25 pending artist searches per server
+- 10 artists per bulk operation
+- 5 manual release scans per server per day
+- Shared five-minute manual scan cooldown
+
+Automatic release checks continue independently of manual scan allowances.
+
+## 🐛 Support and Feedback
+
+Metal Release Radar is currently undergoing closed beta testing.
+
+[Report a bug or suggest an improvement](https://github.com/simplybass/metal-release-radar-legal/issues)
+
+Please do not include credentials, authentication tokens, or private server information in public reports.
+
+## 📜 Legal
+
+- [Privacy Policy](PRIVACY.md)
+- [Terms of Service](TERMS.md)
+
+## ❤️ About
+
+Independently developed by simplybass.
+
+Free to use and built for the music community.
+
+**Stay loud. Never miss a release. 🤘**

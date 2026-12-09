@@ -2,6 +2,16 @@
 
 All notable changes to Metal Release Radar will be documented here.
 
+## v2.9.0 — December 9, 2026
+
+### Discussion Channel Support
+
+- Configure an optional music discussion channel through `/settings`.
+- Browse tracked artists, latest releases and discographies in either configured channel.
+- Keep automatic release announcements separate from music discussions.
+- Preserve administrator-only management controls.
+- Maintain independent settings for each Discord server.
+
 ## v2.8.3 — December 8, 2026
 
 ### Maintenance Update

@@ -10,48 +10,106 @@ By installing or using Metal Release Radar, you agree to these Terms of Service.
 
 ## 2. Description of Service
 
-Metal Release Radar is an independently operated Discord application that provides automated music release tracking, artist management, interactive settings, and streaming platform links. The application is currently provided free of charge and is undergoing beta development.
+Metal Release Radar is an independently operated Discord application that provides automated music release tracking, artist management, historical release notifications, and streaming platform links.
 
-## 3. Acceptable Use
+The application is currently provided free of charge and is undergoing closed beta development.
+
+## 3. Server Administrator Responsibilities
+
+Server administrators are responsible for:
+
+- Authorizing the installation of the application.
+- Configuring appropriate notification channels and permissions.
+- Managing their server's artist watchlist.
+- Managing notification preferences.
+- Using historical release backfill responsibly.
+- Ensuring their use of the application complies with Discord's Terms of Service and applicable laws.
+
+Management functionality requires appropriate Discord permissions.
+
+## 4. Acceptable Use
 
 Users agree not to:
 
 - Abuse or intentionally overload the application.
-- Attempt to bypass API limits or security protections.
+- Attempt to bypass usage limits or security protections.
 - Attempt unauthorized access to application infrastructure or data.
+- Exploit vulnerabilities or interfere with other servers.
 - Use the application in violation of Discord's Terms of Service or applicable laws.
 - Interfere with the application's operation or other users.
 
-Server administrators are responsible for configuring notification channels, granting appropriate permissions, managing their watchlists, and reviewing bulk removal selections before confirming changes. Management actions must be performed only with appropriate authorization.
+## 5. Fair Usage
 
-## 4. Third-Party Services
+To maintain service availability and support free operation, Metal Release Radar applies usage restrictions.
 
-Metal Release Radar relies on third-party APIs and cloud services. Music metadata, album artwork, and streaming links are provided by external services and remain subject to the rights of their respective rights holders. Metal Release Radar does not host or distribute music. Use of linked services is subject to their own terms.
+Current closed beta limits include:
 
-## 5. Service Availability
+- 100 tracked artists per server.
+- 25 pending artist searches per server.
+- 10 artists per bulk operation.
+- Five manual release scans per server per day.
+- A shared five-minute manual scan cooldown.
 
-The application is provided on an as-is and as-available basis. Continuous availability, complete release coverage, accurate metadata, and successful notification delivery are not guaranteed. Features, usage limits, and service availability may change without notice.
+Additional API rate limits and operational safeguards may apply.
 
-Pausing notifications may cause announcements to be skipped rather than delivered later. Cached metadata may be removed through automated retention processes and may require synchronization again when an artist is re-added. Manual scans and other operations may be subject to shared rate limits.
+Usage limits may change as the application evolves.
 
-## 6. Limitation of Liability
+## 6. Third-Party Services
 
-To the extent permitted by applicable law, the developer is not responsible for damages, losses, missed notifications, inaccurate release information, or interruptions resulting from use of the application. Nothing in these terms limits rights or remedies that cannot lawfully be excluded.
+Metal Release Radar relies on third-party APIs and cloud services.
 
-## 7. Suspension and Termination
+Music metadata, album artwork, and streaming links are provided by external services and remain the property of their respective rights holders.
 
-Access may be restricted or terminated in cases of abuse, security concerns, violations of these terms, or operational limitations. Users may stop using the application at any time by removing it from their Discord server. Removal does not automatically delete all stored data. Server administrators may request deletion as described in the [Privacy Policy](PRIVACY.md).
+Metal Release Radar does not host or distribute music.
 
-## 8. Changes to These Terms
+Access to music through external streaming platforms may require separate accounts or subscriptions.
 
-These terms may be updated as the application evolves. The latest version will be available through the project's GitHub repository.
+## 7. Service Availability
 
-## 9. Independence
+The application is provided on an as-is and as-available basis.
 
-Metal Release Radar is an independent project and is not affiliated with Discord, Apple Music, Spotify, YouTube Music, Tidal, or MusicLink.
+Continuous availability, complete release coverage, accurate metadata, working streaming links, and successful notification delivery are not guaranteed.
 
-## 10. Contact
+As a beta application, Metal Release Radar may experience bugs, service interruptions, or unexpected behavior.
 
-Questions regarding these terms may be directed to the developer through the project's GitHub repository:
+Features, usage limits, and service availability may change.
+
+## 8. Limitation of Liability
+
+To the extent permitted by applicable law, the developer is not responsible for damages, losses, missed notifications, inaccurate release information, or interruptions resulting from use of the application.
+
+Nothing in these terms excludes rights or protections that cannot lawfully be excluded.
+
+## 9. Suspension and Termination
+
+Access may be restricted or terminated in cases of abuse, security concerns, violations of these terms, or operational limitations.
+
+Users may stop using the application at any time by removing it from their Discord server.
+
+Server-specific data deletion requests may be submitted in accordance with the Privacy Policy.
+
+## 10. AI-Assisted Development
+
+Metal Release Radar was created and is maintained by simplybass, with development assistance from ChatGPT by OpenAI.
+
+The project remains independently operated. Project decisions, deployment, testing, and maintenance are managed by simplybass.
+
+## 11. Independence
+
+Metal Release Radar is an independent project and is not affiliated with or endorsed by Discord, Apple Music, Spotify, YouTube Music, Tidal, MusicLink, or OpenAI.
+
+## 12. Changes to These Terms
+
+These Terms of Service may be updated as the application evolves.
+
+The latest version will be available through the official public project repository.
+
+## 13. Contact
+
+Questions regarding these terms may be directed to the developer through the official project repository:
 
 https://github.com/simplybass/metal-release-radar-legal
+
+## 14. Privacy Policy
+
+For information about application data collection, storage, retention, and deletion, please review the [Privacy Policy](PRIVACY.md).

@@ -1,0 +1,61 @@
+# Changelog — Metal Release Radar
+
+All notable changes to Metal Release Radar will be documented here.
+
+## v2.8.2 — December 8, 2026
+
+### Closed Beta
+
+- Simplified historical release backfill with selectable date ranges.
+- Optional release type filtering.
+- Improved API authentication and input validation.
+- Improved notification delivery safeguards.
+- Introduced server-specific watchlist and manual scan limits.
+- Improved application error logging.
+- Updated public documentation and legal policies.
+
+## v2.8.1 — Closed Beta Preparation
+
+- Automatic background notification delivery.
+- Preserved notification preferences when changing notification channels.
+- Improved backup and disaster recovery procedures.
+- Removed temporary command registration functionality.
+
+## v2.8 — Historical Release Backfill
+
+- Introduced `/backfill` for previously unannounced releases.
+- Added confirmation previews and duplicate notification protection.
+- Added album, EP, and single filtering.
+- Reduced manual release scan cooldown to five minutes.
+
+## v2.7 — Interactive Settings
+
+- Introduced interactive server settings.
+- Added notification pause and resume controls.
+- Improved server configuration management.
+- Introduced automatic artist cache retention management.
+
+## v2.6 — Bulk Artist Management
+
+- Introduced bulk artist removal.
+- Added interactive artist selection and confirmation.
+- Improved artist removal safeguards.
+
+## v2.5 — Artist Management Improvements
+
+- Introduced bulk artist addition.
+- Improved artist autocomplete and search accuracy.
+- Improved exact artist matching.
+
+## v2.4 — Live Artist Onboarding
+
+- Introduced live artist onboarding status updates.
+- Added automatic artist profile discovery.
+- Added pending artist search management.
+- Improved automatic release synchronization.
+
+---
+
+Metal Release Radar is independently developed and maintained by simplybass with AI-assisted development from ChatGPT by OpenAI.
+
+**Stay loud. Never miss a release. 🤘**

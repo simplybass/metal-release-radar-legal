@@ -2,6 +2,21 @@
 
 All notable changes to Metal Release Radar will be documented here.
 
+## v2.8.3 — December 8, 2026
+
+### Maintenance Update
+
+- Improved database query efficiency.
+- Improved automatic cache maintenance.
+- Added automatic cleanup of expired usage records.
+- Reduced unnecessary application logging.
+- Removed obsolete application functionality.
+- Improved internal version management.
+- Strengthened backup security.
+- Verified independent notification delivery across multiple Discord servers.
+
+All existing Discord commands and user-facing features remain available.
+
 ## v2.8.2 — December 8, 2026
 
 ### Closed Beta

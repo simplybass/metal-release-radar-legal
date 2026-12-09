@@ -112,4 +112,42 @@ Automatic release checks continue independently of manual scan allowances.
 
 Metal Release Radar is currently undergoing closed beta testing.
 
-[Report a bug or suggest an improvement](https://github.com/simplybass/metal-release
+[Report a bug or suggest an improvement](https://github.com/simplybass/metal-release-radar-legal/issues)
+
+Please do not include credentials, authentication tokens, or private server information in public reports.
+
+## 📜 Legal
+
+- [Privacy Policy](PRIVACY.md)
+- [Terms of Service](TERMS.md)
+
+## ❤️ About
+
+Metal Release Radar was created and is independently maintained by **simplybass**, a passionate music fan who wanted a better way to keep up with new releases.
+
+Free to use and built for the music community.
+
+## 🤖 AI-Assisted Development
+
+Metal Release Radar was built through a collaboration between human creativity and artificial intelligence.
+
+[ChatGPT by OpenAI](https://chatgpt.com/) played a significant role throughout the development process, assisting with:
+
+- Application architecture and design
+- Code development and optimization
+- Database design and management
+- Troubleshooting and debugging
+- Security reviews and safeguards
+- Feature planning and implementation
+- Documentation and testing procedures
+- Infrastructure optimization and disaster recovery
+
+Project direction, deployment, testing, and maintenance are managed by simplybass.
+
+AI was used as a development assistant. The bot's core music tracking and notification functionality does not require a generative AI service.
+
+Metal Release Radar is an independent project and is not affiliated with or endorsed by OpenAI.
+
+**Built by a music fan, powered by technology, and made possible through human and AI collaboration.**
+
+**Stay loud. Never miss a release. 🤘**

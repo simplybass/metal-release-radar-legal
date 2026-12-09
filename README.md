@@ -10,7 +10,7 @@
 
 ---
 
-**Current version:** v2.8.2  
+**Current version:** v2.8.3 
 **Release status:** Closed Beta
 
 Metal Release Radar is a free Discord application that automatically tracks music releases and delivers notifications directly to your Discord server.

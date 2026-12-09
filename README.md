@@ -109,6 +109,7 @@ During closed beta, the following limits apply:
 Automatic release checks continue independently of manual scan allowances.
 
 ## 🐛 Support and Feedback
+[View the project changelog](CHANGELOG.md)
 
 Metal Release Radar is currently undergoing closed beta testing.
 

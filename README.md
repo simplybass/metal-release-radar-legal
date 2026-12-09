@@ -112,19 +112,4 @@ Automatic release checks continue independently of manual scan allowances.
 
 Metal Release Radar is currently undergoing closed beta testing.
 
-[Report a bug or suggest an improvement](https://github.com/simplybass/metal-release-radar-legal/issues)
-
-Please do not include credentials, authentication tokens, or private server information in public reports.
-
-## 📜 Legal
-
-- [Privacy Policy](PRIVACY.md)
-- [Terms of Service](TERMS.md)
-
-## ❤️ About
-
-Independently developed by simplybass.
-
-Free to use and built for the music community.
-
-**Stay loud. Never miss a release. 🤘**
+[Report a bug or suggest an improvement](https://github.com/simplybass/metal-release

@@ -2,6 +2,26 @@
 
 All notable changes to Metal Release Radar will be documented here.
 
+## v2.9.1 — December 9, 2026
+
+### Community Artist Management
+- Added configurable Radar Member permissions.
+- Trusted members can add artists without administrator privileges.
+- Members can manage their own pending artist searches.
+- Artist removal and server management remain administrator-only.
+
+### Improvements
+- Faster artist additions through cache-first lookups.
+- Improved duplicate artist prevention.
+- Reduced unnecessary external searches.
+- Optimized bulk artist onboarding.
+- Improved help messages and response formatting.
+
+### Security
+- Validated role-based authorization.
+- Verified pending request ownership and server isolation.
+- Verified permission revocation and administrative restrictions.
+
 ## v2.9.0 — December 9, 2026
 
 ### Discussion Channel Support
